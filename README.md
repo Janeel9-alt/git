@@ -422,3 +422,6 @@ To github.com:ifireiceya/MyFirstRepo.git
 - revert
 - rebase
 - cherry-pick
+
+## Lecture practice
+Spelling correction prepared in a separate branch.
